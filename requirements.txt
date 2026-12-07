@@ -9,7 +9,7 @@ plotly
 shapely
 trimesh
 networkx
-docxtpl
+docform
 pydantic==2.10.3
 openpyxl
 setuptools<81  # Pin to avoid pkg_resources deprecation warning from docxcompose
